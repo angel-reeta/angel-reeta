@@ -25,20 +25,26 @@ Building reliable data workflows and turning raw data into useful insights.
 
 ## 🛠️ Tech Stack
 
-**Programming & Data:**  
-Python · SQL · Java · Pandas · NumPy · PySpark
+**Programming & Web Development:**  
+Python · Java (Basics) · HTML · CSS · REST APIs
 
-**Databases:**  
-MySQL · PostgreSQL
+**Data Science & Processing:**  
+NumPy · Pandas · PySpark · Statistics · AI Basics
 
-**Data Engineering:**  
-ETL · Apache Airflow · dbt · REST APIs
+**Databases & Database Tools:**  
+MySQL · PostgreSQL · MySQL Workbench · DBeaver
 
-**Cloud & DevOps:**  
-AWS · Docker · Kubernetes (Basics) · Linux · Git · GitHub
+**Data Engineering & Testing:**  
+ETL · Apache Airflow · dbt · Pytest
 
-**Other Tools:**  
-Excel · Power BI · Pytest · VS Code · DBeaver · SQL Workbench
+**Cloud, DevOps & Operating Systems:**  
+AWS · Docker · Kubernetes · Linux · Ubuntu · Debian
+
+**Developer Tools & Platforms:**  
+Git · GitHub · Firebase · Vercel
+
+**Analytics & Visualization:**  
+Excel · Power BI
 
 ## 🚀 Featured Projects
 
