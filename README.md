@@ -48,28 +48,12 @@ Excel · Power BI
 
 ## 🚀 Featured Projects
 
-### 1. Meridian Commerce — Data Engineering Pipeline
-An end-to-end e-commerce data engineering project focused on ingesting data from CSV files and REST APIs, processing it with Python, and storing it in PostgreSQL. The project uses Docker and is being developed with orchestration and transformation components.
 
-**Tech:** Python · Pandas · PostgreSQL · FastAPI · Docker · Airflow · dbt  
-[View Repository](https://github.com/angel-reeta/meridian-commerce)
-
-### 2. E-Commerce Sales Analytics — SQL
+### 1. E-Commerce Sales Analytics — SQL
 Analysed e-commerce data using MySQL to explore customer, order, payment, product, and sales trends through structured SQL queries.
 
 **Tech:** MySQL · SQL · Data Analysis  
 [View Repository](https://github.com/angel-reeta/ecommerce-sales-analytics-sql)
-
-### 3. Excel Data Analysis Practice
-A collection of spreadsheet exercises covering data cleaning, formulas, pivot tables, charts, and dashboard-building fundamentals.
-
-**Tech:** Microsoft Excel · Data Cleaning · Pivot Tables  
-[View Repository](https://github.com/angel-reeta/excel-practice)
-
-### 4. Chennai FloodCast AI — In Progress
-Exploring rainfall-data preparation and locality-level flood prediction for Chennai, with a planned Streamlit dashboard for visualising results.
-
-**Tech:** Python · Pandas · Data Cleaning · Machine Learning · Streamlit
 
 ## 📊 GitHub Activity
 
