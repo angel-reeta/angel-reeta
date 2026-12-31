@@ -28,7 +28,7 @@ Building reliable data workflows and turning raw data into useful insights.
 **Programming & Web Development:**  
 Python · Java (Basics) · HTML · CSS · REST APIs
 
-**Data Science & Processing:**  
+**Data Science & Data Processing:**  
 NumPy · Pandas · PySpark · Statistics · AI Basics
 
 **Databases & Database Tools:**  
@@ -43,7 +43,7 @@ AWS · Docker · Kubernetes · Linux · Ubuntu · Debian
 **Developer Tools & Platforms:**  
 Git · GitHub · Firebase · Vercel
 
-**Analytics & Visualization:**  
+**Data Analytics & Visualization:**  
 Excel · Power BI
 
 ## 🚀 Featured Projects
